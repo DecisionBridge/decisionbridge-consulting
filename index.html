@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecisionBridge Consulting</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">
+      <div class="logo">DB</div>
+      <div>
+        <strong>DECISION<span>BRIDGE</span></strong>
+        <small>CONSULTING</small>
+      </div>
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Strategy | Systems | Research</p>
+      <h1>Turning Data into Evidence, Decisions and Greater Impact</h1>
+      <p class="lead">
+        DecisionBridge Consulting helps organisations, businesses and development programmes
+        generate credible evidence, strengthen systems and make better decisions.
+      </p>
+      <div class="buttons">
+        <a class="btn primary" href="#contact">Work With Us</a>
+        <a class="btn secondary" href="#services">View Services</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="card-title">Our Focus</div>
+      <div class="focus-grid">
+        <div>Data</div>
+        <div>Evidence</div>
+        <div>Systems</div>
+        <div>Impact</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div><strong>Evidence</strong><span>that matters</span></div>
+    <div><strong>Data</strong><span>that informs</span></div>
+    <div><strong>Systems</strong><span>that deliver</span></div>
+    <div><strong>Insight</strong><span>that drives impact</span></div>
+  </section>
+
+  <section id="services" class="section">
+    <p class="eyebrow center">Core Services</p>
+    <h2>Practical support for evidence, analytics and strategy</h2>
+
+    <div class="services">
+      <article>
+        <span class="number">1</span>
+        <h3>Research, Evaluation & Evidence</h3>
+        <p>Applied social research, baseline and endline studies, impact evaluations, thematic studies, policy analysis and donor reporting.</p>
+      </article>
+
+      <article>
+        <span class="number green">2</span>
+        <h3>MEAL Systems & Performance Frameworks</h3>
+        <p>MEAL frameworks, logframes, results frameworks, indicator systems, data quality assurance, accountability and learning systems.</p>
+      </article>
+
+      <article>
+        <span class="number teal">3</span>
+        <h3>Data Systems & Decision Support</h3>
+        <p>Digital data collection systems, dashboards, reporting automation, data management, Power BI visualisation and GIS-based insights.</p>
+      </article>
+
+      <article>
+        <span class="number gold">4</span>
+        <h3>Strategy, Planning & SME Advisory</h3>
+        <p>Organisational strategy, operational planning, performance systems, business plans, proposal development and SME structuring.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="approach" class="approach">
+    <div>
+      <p class="eyebrow">Our Approach</p>
+      <h2>Simple, practical and decision-focused.</h2>
+      <p>
+        We bridge the gap between information and action by helping clients understand what data means,
+        what decisions it should support, and how those decisions can create measurable impact.
+      </p>
+    </div>
+    <div class="steps">
+      <div><strong>01</strong><span>Data collected</span></div>
+      <div><strong>02</strong><span>Evidence interpreted</span></div>
+      <div><strong>03</strong><span>Decisions made</span></div>
+      <div><strong>04</strong><span>Impact improved</span></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Ready to turn your data into decisions?</h2>
+      <p>Use the form to tell us what support you need. Your message will be captured through Netlify Forms.</p>
+      <div class="contact-details">
+        <p><strong>Email:</strong> musinakeg@outlook.com</p>
+        <p><strong>Phone:</strong> +263 777 689 700 / +263 719 689 700</p>
+        <p><strong>Location:</strong> Harare, Zimbabwe</p>
+      </div>
+    </div>
+
+    <form class="contact-form" name="decisionbridge-enquiry" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="decisionbridge-enquiry" />
+
+      <label>
+        Full Name
+        <input type="text" name="name" placeholder="Your full name" required />
+      </label>
+
+      <label>
+        Email Address
+        <input type="email" name="email" placeholder="Your email address" required />
+      </label>
+
+      <label>
+        Organisation
+        <input type="text" name="organisation" placeholder="Organisation or company name" />
+      </label>
+
+      <label>
+        Service Needed
+        <select name="service" required>
+          <option value="">Select a service</option>
+          <option>Research, Evaluation & Evidence</option>
+          <option>MEAL Systems & Performance Frameworks</option>
+          <option>Data Systems & Decision Support</option>
+          <option>Strategy, Planning & SME Advisory</option>
+          <option>Other / Not sure yet</option>
+        </select>
+      </label>
+
+      <label>
+        Message
+        <textarea name="message" rows="5" placeholder="Briefly describe what you need support with" required></textarea>
+      </label>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2026 DecisionBridge Consulting. Data-driven. Impact-focused. Systems-strong.
+  </footer>
+</body>
+</html>
